@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张三 - 全栈开发工程师</title>
+<style>
+  :root { --bg: #fafafa; --card: #fff; --text: #333; --muted: #666; --accent: #2563eb; --border: #e5e7eb; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+  .header { background: var(--card); border-radius: 12px; padding: 36px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .header h1 { font-size: 28px; margin-bottom: 4px; }
+  .header .title { font-size: 16px; color: var(--accent); margin-bottom: 12px; }
+  .header .contact { font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; }
+  .header .contact span { white-space: nowrap; }
+  .section { background: var(--card); border-radius: 12px; padding: 28px 36px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .section h2 { font-size: 18px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); }
+  .skill-group { margin-bottom: 10px; }
+  .skill-group .cat { font-weight: 600; font-size: 14px; color: var(--accent); min-width: 60px; display: inline-block; }
+  .skill-group .items { font-size: 14px; color: var(--text); }
+  .exp-item, .edu-item, .proj-item { margin-bottom: 18px; }
+  .exp-item:last-child, .edu-item:last-child, .proj-item:last-child { margin-bottom: 0; }
+  .exp-header, .edu-header { display: flex; justify-content: space-between; align-items: baseline; }
+  .exp-header .org, .edu-header .org { font-weight: 600; font-size: 15px; }
+  .exp-header .role, .edu-header .degree { font-size: 14px; color: var(--muted); }
+  .exp-header .date { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .exp-item ul { margin-top: 6px; padding-left: 20px; }
+  .exp-item li { font-size: 14px; margin-bottom: 2px; }
+  .proj-item .proj-name { font-weight: 600; font-size: 15px; }
+  .proj-item .proj-url { font-size: 13px; color: var(--accent); margin-left: 8px; }
+  .proj-item .proj-desc { font-size: 14px; color: var(--muted); margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>张三</h1>
+    <div class="title">全栈开发工程师</div>
+    <div class="contact">
+      <span>📧 zhangsan@example.com</span><span>📱 138-0000-0000</span>
+      <span>🔗 github.com/zhangsan</span><span>🌐 zhangsan.dev</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>个人简介</h2>
+    <p style="font-size:14px">5 年全栈开发经验，热爱开源，曾获 2025 年 AI Hackathon 一等奖。擅长 Python、React 和云原生技术。</p>
+  </div>
+
+  <div class="section">
+    <h2>技能</h2>
+    <div class="skill-group"><span class="cat">语言</span> <span class="items">Python, TypeScript, Go, Rust</span></div>
+<div class="skill-group"><span class="cat">前端</span> <span class="items">React, Vue.js, Tailwind CSS</span></div>
+<div class="skill-group"><span class="cat">后端</span> <span class="items">FastAPI, Django, PostgreSQL, Redis</span></div>
+<div class="skill-group"><span class="cat">工具</span> <span class="items">Docker, Kubernetes, GitHub Actions, Linux</span></div>
+  </div>
+
+  <div class="section">
+    <h2>工作经历</h2>
+    <div class="exp-item"><div class="exp-header"><span class="org">字节跳动</span><span class="date">2024-03 - 至今</span></div><div class="role">高级前端工程师</div><ul><li>主导设计并实现了内部低代码平台，服务 2000+ 开发者</li><li>优化首页加载性能，LCP 从 3.2s 降至 0.8s</li><li>带领 5 人团队完成核心模块重构</li></ul></div>
+<div class="exp-item"><div class="exp-header"><span class="org">阿里巴巴</span><span class="date">2022-07 - 2024-02</span></div><div class="role">前端开发工程师</div><ul><li>参与双十一大促前端开发，支撑百万级 QPS</li><li>开发内部组件库，覆盖 30+ 业务线</li><li>推动团队 ESLint 规范落地，代码质量提升 40%</li></ul></div>
+  </div>
+
+  <div class="section">
+    <h2>教育背景</h2>
+    <div class="edu-item"><div class="edu-header"><span class="org">浙江大学</span><span class="date">2020 - 2022</span></div><div class="degree">计算机科学与技术 · 硕士</div></div>
+<div class="edu-item"><div class="edu-header"><span class="org">华中科技大学</span><span class="date">2016 - 2020</span></div><div class="degree">软件工程 · 学士</div></div>
+  </div>
+
+  <div class="section">
+    <h2>项目</h2>
+    <div class="proj-item"><span class="proj-name">AI Code Reviewer</span><a class="proj-url" href="https://github.com/zhangsan/ai-cr">github.com/zhangsan/ai-cr</a><div class="proj-desc">基于 LLM 的自动化代码审查工具，支持 GitLab/GitHub 集成，已获 1.2k Stars</div></div>
+<div class="proj-item"><span class="proj-name">Promptfolio</span><a class="proj-url" href="https://github.com/zhangsan/promptfolio">github.com/zhangsan/promptfolio</a><div class="proj-desc">终端简历生成器，从 JSON 一键生成 HTML/Markdown 简历，黑客松获奖项目</div></div>
+  </div>
+</div>
+</body>
+</html>

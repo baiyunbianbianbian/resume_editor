@@ -1,0 +1,65 @@
+{
+  "name": "张三",
+  "title": "全栈开发工程师",
+  "email": "zhangsan@example.com",
+  "phone": "138-0000-0000",
+  "github": "github.com/zhangsan",
+  "website": "zhangsan.dev",
+  "summary": "5 年全栈开发经验，热爱开源，曾获 2025 年 AI Hackathon 一等奖。擅长 Python、React 和云原生技术。",
+  "skills": [
+    {"category": "语言", "items": ["Python", "TypeScript", "Go", "Rust"]},
+    {"category": "前端", "items": ["React", "Vue.js", "Tailwind CSS"]},
+    {"category": "后端", "items": ["FastAPI", "Django", "PostgreSQL", "Redis"]},
+    {"category": "工具", "items": ["Docker", "Kubernetes", "GitHub Actions", "Linux"]}
+  ],
+  "experiences": [
+    {
+      "company": "字节跳动",
+      "title": "高级前端工程师",
+      "start": "2024-03",
+      "end": "至今",
+      "highlights": [
+        "主导设计并实现了内部低代码平台，服务 2000+ 开发者",
+        "优化首页加载性能，LCP 从 3.2s 降至 0.8s",
+        "带领 5 人团队完成核心模块重构"
+      ]
+    },
+    {
+      "company": "阿里巴巴",
+      "title": "前端开发工程师",
+      "start": "2022-07",
+      "end": "2024-02",
+      "highlights": [
+        "参与双十一大促前端开发，支撑百万级 QPS",
+        "开发内部组件库，覆盖 30+ 业务线",
+        "推动团队 ESLint 规范落地，代码质量提升 40%"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "浙江大学",
+      "degree": "计算机科学与技术 · 硕士",
+      "start": "2020",
+      "end": "2022"
+    },
+    {
+      "school": "华中科技大学",
+      "degree": "软件工程 · 学士",
+      "start": "2016",
+      "end": "2020"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Code Reviewer",
+      "url": "github.com/zhangsan/ai-cr",
+      "description": "基于 LLM 的自动化代码审查工具，支持 GitLab/GitHub 集成，已获 1.2k Stars"
+    },
+    {
+      "name": "Promptfolio",
+      "url": "github.com/zhangsan/promptfolio",
+      "description": "终端简历生成器，从 JSON 一键生成 HTML/Markdown 简历，黑客松获奖项目"
+    }
+  ]
+}
